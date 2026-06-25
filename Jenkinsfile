@@ -4,20 +4,18 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'Checking out code...'
+                echo 'Code checked out from GitHub'
             }
         }
 
-        stage('Build Docker Image') {
+        stage('Verify Files') {
             steps {
-                echo 'Building Docker image...'
-                sh 'docker build -t python-app .'
+                sh 'ls -R'
             }
         }
 
         stage('Deploy to Kubernetes') {
             steps {
-                echo 'Deploying to EKS...'
                 sh 'kubectl apply -f kubernetes/deployment.yml'
                 sh 'kubectl apply -f kubernetes/service.yml'
             }
