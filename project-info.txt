@@ -1,0 +1,12 @@
+Cluster Name:
+devops-eks
+
+ECR Repository:
+726871385945.dkr.ecr.ap-south-1.amazonaws.com/python-app
+
+AWS Region:
+ap-south-1
+
+
+
+ecr_repository_url = "726871385945.dkr.ecr.ap-south-1.amazonaws.com/python-app"
