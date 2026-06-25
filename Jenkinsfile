@@ -8,16 +8,15 @@ pipeline {
             }
         }
 
-        stage('Verify Files') {
+        stage('Verify Project Files') {
             steps {
                 sh 'ls -R'
             }
         }
 
-        stage('Deploy to Kubernetes') {
+        stage('CI Complete') {
             steps {
-                sh 'kubectl apply -f kubernetes/deployment.yml'
-                sh 'kubectl apply -f kubernetes/service.yml'
+                echo 'CI pipeline completed successfully'
             }
         }
     }
